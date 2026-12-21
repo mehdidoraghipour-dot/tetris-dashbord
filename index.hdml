@@ -1,5 +1,5 @@
 <!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>تتریس - سود سفارش‌ها</title>
-<meta name="claude:search" content="داشبورد مدیریت مالی و عملیاتی شرکت تتریس: ثبت سفارش، هزینه، خرید قطعه و تکنسین، نمودار سود، و چت با Claude که می‌تواند داده‌ها را تحلیل و ویرایش کند. شبیه یک نرم‌افزار حسابداری و CRM ساده.">
+<script src="check.js" defer></script><meta name="claude:search" content="داشبورد مدیریت مالی و عملیاتی شرکت تتریس: ثبت سفارش، هزینه، خرید قطعه و تکنسین، نمودار سود، و چت با Claude که می‌تواند داده‌ها را تحلیل و ویرایش کند. شبیه یک نرم‌افزار حسابداری و CRM ساده.">
 <style>
 :root{--s3:#8a3f7e;--s4:#c98500;--s5:#3d9fd6;--bg:#f3f5fa;--card:#fff;--ink:#172033;--mute:#5d677c;--line:#e4e8f1;--a:#2b4ea8;--b:#5f9c63;--bad:#c0352b;--soft:#eef4ef}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--s3:#b0559f;--s4:#b8860b;--s5:#2f9fc4;--bg:#10131a;--card:#1a1a19;--ink:#eef0f4;--mute:#a9b0be;--line:#30333c;--a:#5b7fd6;--b:#4f9a55;--bad:#ff8078;--soft:#222a38}}
